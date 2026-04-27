@@ -1,0 +1,17 @@
+Id  Interest 
+1   Epidemology
+2   Biostatistics
+3   ClinicalResearch
+4   HealthPolicy
+5   Epidemology
+6   Biostatistics
+7   Biostatistics
+8   ClinicalResearch
+9   HealthPolicy
+10  Epidemology
+11  Biostatistics
+12  Biostatistics
+13  ClinicalResearch
+14  HealthPolicy
+15  Epidemology
+16  Biostatistics
